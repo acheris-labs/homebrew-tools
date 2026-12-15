@@ -8,8 +8,8 @@
 # block points at our own appcast so Homebrew's tooling reads versions from
 # the same feed the app does.
 cask "tracker" do
-  version "0.4.3"
-  sha256 "0b296aa5c1747925c547a4799a9b8e566777e6dc125d23b5d013953978cded46"
+  version "0.5.0"
+  sha256 "18d03c2708f63bd7c1bdadbae0dffd228921230195610aaa878889336555f310"
 
   url "https://github.com/acheris-labs/tracker/releases/download/v#{version}/Tracker-#{version}.dmg"
   name "Tracker"
